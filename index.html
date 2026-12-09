@@ -1,12 +1,867 @@
+
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Irfanizz | Portfolio</title>
-  </head>
-  <body>
-    <h1>Hello, I'm Irfan.</h1>
-    <p>Welcome to my portfolio.</p>
-  </body>
+<html lang="ms" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>IRFANIZZ | Personal Portfolio</title>
+
+  <meta
+    name="description"
+    content="Portfolio Irfan Jamaluddin — web development, technology and digital projects."
+  />
+
+  <meta name="theme-color" content="#151914" />
+
+  <!-- Tailwind compiled CSS -->
+  <link href="./output.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- =====================================
+       HEADER
+  ====================================== -->
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+
+      <!-- Brand -->
+      <a href="#home" class="brand" aria-label="IRFANIZZ Home">
+        IrfanIzz<span>.</span>
+      </a>
+
+      <div class="nav-controls">
+
+        <!-- Language Switch -->
+        <div class="language-switch" aria-label="Language selector">
+          <button class="language-btn active" data-lang="ms">
+            BM
+          </button>
+
+          <button class="language-btn" data-lang="en">
+            EN
+          </button>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button
+          class="icon-button theme-toggle"
+          id="themeToggle"
+          aria-label="Switch theme"
+          title="Switch theme"
+        >
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/>
+          </svg>
+
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+          </svg>
+        </button>
+
+        <!-- Hamburger -->
+        <button
+          class="icon-button menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="menuPanel"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- =====================================
+       MENU BACKDROP
+  ====================================== -->
+
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+
+
+  <!-- =====================================
+       NAVIGATION PANEL
+  ====================================== -->
+
+  <aside
+    class="menu-panel"
+    id="menuPanel"
+    aria-label="Navigation menu"
+    aria-hidden="true"
+    inert
+  >
+
+    <div class="menu-heading">
+
+      <span class="brand">
+        IRFANIZZ<span>.</span>
+      </span>
+
+      <button
+        class="icon-button close-menu"
+        id="closeMenu"
+        aria-label="Close menu"
+      >
+        &times;
+      </button>
+
+    </div>
+
+
+    <!-- Navigation Links -->
+
+    <div class="menu-grid">
+
+      <a href="#home" class="menu-link active" data-section="home">
+        <span data-ms="Utama" data-en="Home">Utama</span>
+        <span>→</span>
+      </a>
+
+      <a href="#about" class="menu-link" data-section="about">
+        <span data-ms="Tentang" data-en="About">Tentang</span>
+        <span>→</span>
+      </a>
+
+      <a href="#education" class="menu-link" data-section="education">
+        <span data-ms="Pendidikan" data-en="Education">Pendidikan</span>
+        <span>→</span>
+      </a>
+
+      <a href="#projects" class="menu-link" data-section="projects">
+        <span data-ms="Projek" data-en="Projects">Projek</span>
+        <span>→</span>
+      </a>
+
+      <a href="#qualities" class="menu-link" data-section="qualities">
+        <span data-ms="Kemahiran" data-en="Qualities">Kemahiran</span>
+        <span>→</span>
+      </a>
+
+      <a href="#experience" class="menu-link" data-section="experience">
+        <span data-ms="Pengalaman" data-en="Experience">Pengalaman</span>
+        <span>→</span>
+      </a>
+
+      <a href="#contact" class="menu-link menu-contact" data-section="contact">
+        <span data-ms="Hubungi Saya" data-en="Contact">Hubungi Saya</span>
+        <span>→</span>
+      </a>
+
+    </div>
+
+
+    <!-- Menu Footer -->
+
+    <div class="menu-footer">
+
+      <div class="menu-theme">
+
+        <span data-ms="Tema" data-en="Theme">Tema</span>
+
+        <div class="theme-options">
+
+          <button
+            class="theme-option"
+            data-theme-choice="light"
+            aria-label="Light mode"
+          >
+            ☀
+          </button>
+
+          <button
+            class="theme-option active"
+            data-theme-choice="dark"
+            aria-label="Dark mode"
+          >
+            ☾
+          </button>
+
+        </div>
+      </div>
+
+
+      <a
+        href="#contact"
+        class="contact-cta"
+        data-ms="Mari Berhubung"
+        data-en="Get in touch"
+      >
+        Mari Berhubung <span>↗</span>
+      </a>
+
+    </div>
+
+  </aside>
+
+
+  <!-- =====================================
+       MAIN CONTENT
+  ====================================== -->
+
+  <main class="container">
+
+
+    <!-- HOME / HERO -->
+
+    <section id="home" class="hero section">
+
+      <div class="hero-content">
+
+        <span
+          class="eyebrow"
+          data-ms="PORTFOLIO PERIBADI"
+          data-en="PERSONAL PORTFOLIO"
+        >
+          PORTFOLIO PERIBADI
+        </span>
+
+        <h1>
+          <span data-ms="Hai, saya" data-en="Hello, I'm">
+            Hai, saya
+          </span>
+
+          <span class="accent-text">Irfan.</span>
+        </h1>
+
+        <h2
+          data-ms="IT Developer & Peminat Teknologi"
+          data-en="IT Developer & Technology Enthusiast"
+        >
+          IT Developer & Peminat Teknologi
+        </h2>
+
+        <p
+          class="hero-description"
+          data-ms="Saya berminat dalam pembangunan aplikasi web, teknologi dan penyelesaian digital. Saya sentiasa belajar, meneroka idea baharu dan membina sesuatu yang berguna."
+          data-en="I'm interested in web application development, technology and digital solutions. I'm always learning, exploring new ideas and building useful things."
+        >
+          Saya berminat dalam pembangunan aplikasi web, teknologi dan
+          penyelesaian digital. Saya sentiasa belajar, meneroka idea baharu
+          dan membina sesuatu yang berguna.
+        </p>
+
+
+        <div class="hero-actions">
+
+          <a
+            href="#projects"
+            class="button button-primary"
+            data-ms="Lihat Projek"
+            data-en="View Projects"
+          >
+            Lihat Projek <span>↗</span>
+          </a>
+
+          <a
+            href="#contact"
+            class="button button-secondary"
+            data-ms="Hubungi Saya"
+            data-en="Contact Me"
+          >
+            Hubungi Saya
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- Profile Image Placeholder -->
+
+      <div class="hero-visual">
+
+        <div class="profile-placeholder">
+          <span>IRFANIZZ</span>
+          <small>YOUR PHOTO HERE</small>
+        </div>
+
+        <div class="visual-caption">
+          BUILD · CREATE · IMPROVE
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ABOUT -->
+
+    <section id="about" class="section content-section">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">01 / ABOUT</span>
+
+        <h2
+          data-ms="Tentang Saya"
+          data-en="About Me"
+        >
+          Tentang Saya
+        </h2>
+
+      </div>
+
+
+      <div class="section-copy">
+
+        <p
+          data-ms="Nama saya Irfan. Saya berminat dalam bidang teknologi dan pembangunan perisian. Saya suka meneroka teknologi baharu, memahami cara sesuatu sistem berfungsi dan membina penyelesaian digital."
+          data-en="My name is Irfan. I'm interested in technology and software development. I enjoy exploring new technologies, understanding how systems work and building digital solutions."
+        >
+          Nama saya Irfan. Saya berminat dalam bidang teknologi dan
+          pembangunan perisian. Saya suka meneroka teknologi baharu,
+          memahami cara sesuatu sistem berfungsi dan membina penyelesaian digital.
+        </p>
+
+        <p class="muted-text">
+          [Tambahkan latar belakang dan perjalanan anda di sini.]
+        </p>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- EDUCATION -->
+
+    <section id="education" class="section content-section">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">02 / EDUCATION</span>
+
+        <h2
+          data-ms="Pendidikan"
+          data-en="Education"
+        >
+          Pendidikan
+        </h2>
+
+      </div>
+
+
+      <article class="info-card">
+
+        <span class="card-label">EDUCATION</span>
+
+        <h3>[Nama institusi]</h3>
+
+        <p>[Kelayakan / Program pengajian]</p>
+
+        <span class="muted-text">
+          [Tahun pengajian]
+        </span>
+
+      </article>
+
+    </section>
+
+
+
+    <!-- PROJECTS -->
+
+    <section id="projects" class="section content-section">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">03 / SELECTED WORK</span>
+
+        <h2
+          data-ms="Projek Pilihan"
+          data-en="Selected Projects"
+        >
+          Projek Pilihan
+        </h2>
+
+        <p
+          data-ms="Beberapa projek dan hasil kerja yang ingin saya kongsikan."
+          data-en="A selection of projects and work I'd like to share."
+        >
+          Beberapa projek dan hasil kerja yang ingin saya kongsikan.
+        </p>
+
+      </div>
+
+
+      <div class="project-grid">
+
+
+        <!-- Project 01 -->
+
+        <article class="project-card">
+
+          <div class="project-visual">
+            01
+          </div>
+
+          <div class="project-info">
+
+            <span class="card-label">
+              WEB DEVELOPMENT
+            </span>
+
+            <h3>[Nama projek pertama]</h3>
+
+            <p>
+              [Penerangan ringkas tentang projek dan peranan anda.]
+            </p>
+
+            <span class="tech-list">
+              [PHP · Laravel · MySQL]
+            </span>
+
+          </div>
+
+        </article>
+
+
+        <!-- Project 02 -->
+
+        <article class="project-card">
+
+          <div class="project-visual">
+            02
+          </div>
+
+          <div class="project-info">
+
+            <span class="card-label">
+              WEB APPLICATION
+            </span>
+
+            <h3>[Nama projek kedua]</h3>
+
+            <p>
+              [Penerangan ringkas tentang projek dan fungsi utamanya.]
+            </p>
+
+            <span class="tech-list">
+              [HTML · CSS · JavaScript]
+            </span>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- QUALITIES -->
+
+    <section id="qualities" class="section content-section">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">04 / CAPABILITIES</span>
+
+        <h2
+          data-ms="Kemahiran & Kekuatan"
+          data-en="Skills & Strengths"
+        >
+          Kemahiran & Kekuatan
+        </h2>
+
+      </div>
+
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          Web Development
+        </div>
+
+        <div class="skill-card">
+          Problem Solving
+        </div>
+
+        <div class="skill-card">
+          Database Management
+        </div>
+
+        <div class="skill-card">
+          Continuous Learning
+        </div>
+
+      </div>
+
+      <p class="muted-text">
+        *Senarai ini boleh dikemas kini berdasarkan kemahiran sebenar.
+      </p>
+
+    </section>
+
+
+
+    <!-- EXPERIENCE -->
+
+    <section id="experience" class="section content-section">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">05 / EXPERIENCE</span>
+
+        <h2
+          data-ms="Pengalaman"
+          data-en="Experience"
+        >
+          Pengalaman
+        </h2>
+
+      </div>
+
+
+      <article class="info-card">
+
+        <span class="card-label">
+          [TAHUN / TEMPOH]
+        </span>
+
+        <h3>[Jawatan / Organisasi]</h3>
+
+        <p>
+          [Penerangan ringkas tentang pengalaman dan tanggungjawab.]
+        </p>
+
+      </article>
+
+    </section>
+
+
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="section contact-section">
+
+      <span class="eyebrow">06 / CONTACT</span>
+
+      <h2
+        data-ms="Ada idea untuk dibincangkan?"
+        data-en="Have an idea to discuss?"
+      >
+        Ada idea untuk dibincangkan?
+      </h2>
+
+      <p
+        data-ms="Saya terbuka untuk berhubung dan berkongsi idea."
+        data-en="I'm open to connecting and exchanging ideas."
+      >
+        Saya terbuka untuk berhubung dan berkongsi idea.
+      </p>
+
+      <a
+        href="mailto:your-email@example.com"
+        class="button button-primary"
+      >
+        Email Me <span>↗</span>
+      </a>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- =====================================
+       FOOTER
+  ====================================== -->
+
+  <footer class="site-footer">
+
+    <div class="container footer-content">
+
+      <a href="#home" class="brand">
+        IRFANIZZ<span>.</span>
+      </a>
+
+      <p>
+        © <span id="year"></span> IRFANIZZ. All rights reserved.
+      </p>
+
+      <a href="#home" class="back-top">
+        Back to top ↑
+      </a>
+
+    </div>
+
+  </footer>
+
+
+
+  <!-- =====================================
+       JAVASCRIPT
+  ====================================== -->
+
+  <script>
+
+    const root = document.documentElement;
+
+
+    // =====================================
+    // THEME SYSTEM
+    // =====================================
+
+    const themeToggle = document.getElementById("themeToggle");
+
+    const themeOptions = document.querySelectorAll(
+      "[data-theme-choice]"
+    );
+
+
+    function setTheme(theme) {
+
+      root.dataset.theme = theme;
+
+      localStorage.setItem("irfanizz-theme", theme);
+
+      themeOptions.forEach(button => {
+
+        button.classList.toggle(
+          "active",
+          button.dataset.themeChoice === theme
+        );
+
+      });
+
+    }
+
+
+    const savedTheme = localStorage.getItem("irfanizz-theme");
+
+    setTheme(savedTheme === "light" ? "light" : "dark");
+
+
+    themeToggle.addEventListener("click", () => {
+
+      const newTheme =
+        root.dataset.theme === "dark" ? "light" : "dark";
+
+      setTheme(newTheme);
+
+    });
+
+
+    themeOptions.forEach(button => {
+
+      button.addEventListener("click", () => {
+
+        setTheme(button.dataset.themeChoice);
+
+      });
+
+    });
+
+
+
+    // =====================================
+    // LANGUAGE SYSTEM
+    // =====================================
+
+    const languageButtons = document.querySelectorAll(
+      "[data-lang]"
+    );
+
+
+    function setLanguage(language) {
+
+      root.lang = language;
+
+      document.querySelectorAll("[data-ms][data-en]").forEach(element => {
+
+        element.textContent = element.dataset[language];
+
+      });
+
+
+      languageButtons.forEach(button => {
+
+        button.classList.toggle(
+          "active",
+          button.dataset.lang === language
+        );
+
+      });
+
+
+      localStorage.setItem("irfanizz-language", language);
+
+    }
+
+
+    languageButtons.forEach(button => {
+
+      button.addEventListener("click", () => {
+
+        setLanguage(button.dataset.lang);
+
+      });
+
+    });
+
+
+    setLanguage(
+      localStorage.getItem("irfanizz-language") === "en"
+        ? "en"
+        : "ms"
+    );
+
+
+
+    // =====================================
+    // HAMBURGER MENU
+    // =====================================
+
+    const menuToggle = document.getElementById("menuToggle");
+
+    const closeMenu = document.getElementById("closeMenu");
+
+    const menuPanel = document.getElementById("menuPanel");
+
+    const menuBackdrop = document.getElementById("menuBackdrop");
+
+
+    function openMenu() {
+
+      menuPanel.classList.add("open");
+
+      menuBackdrop.classList.add("visible");
+
+      menuPanel.removeAttribute("inert");
+
+      menuPanel.setAttribute("aria-hidden", "false");
+
+      menuToggle.setAttribute("aria-expanded", "true");
+
+      document.body.classList.add("menu-open");
+
+      closeMenu.focus();
+
+    }
+
+
+    function hideMenu() {
+
+      menuPanel.classList.remove("open");
+
+      menuBackdrop.classList.remove("visible");
+
+      menuPanel.setAttribute("inert", "");
+
+      menuPanel.setAttribute("aria-hidden", "true");
+
+      menuToggle.setAttribute("aria-expanded", "false");
+
+      document.body.classList.remove("menu-open");
+
+      menuToggle.focus();
+
+    }
+
+
+    menuToggle.addEventListener("click", () => {
+
+      if (menuPanel.classList.contains("open")) {
+
+        hideMenu();
+
+      } else {
+
+        openMenu();
+
+      }
+
+    });
+
+
+    closeMenu.addEventListener("click", hideMenu);
+
+    menuBackdrop.addEventListener("click", hideMenu);
+
+
+    document.querySelectorAll(".menu-link, .contact-cta").forEach(link => {
+
+      link.addEventListener("click", hideMenu);
+
+    });
+
+
+    document.addEventListener("keydown", event => {
+
+      if (event.key === "Escape" && menuPanel.classList.contains("open")) {
+
+        hideMenu();
+
+      }
+
+    });
+
+
+
+    // =====================================
+    // ACTIVE SECTION
+    // =====================================
+
+    const sections = document.querySelectorAll(
+      "main section[id]"
+    );
+
+    const menuLinks = document.querySelectorAll(
+      ".menu-link"
+    );
+
+
+    const observer = new IntersectionObserver(entries => {
+
+      entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+          menuLinks.forEach(link => {
+
+            link.classList.toggle(
+              "active",
+              link.dataset.section === entry.target.id
+            );
+
+          });
+
+        }
+
+      });
+
+    }, {
+      rootMargin: "-30% 0px -60% 0px"
+    });
+
+
+    sections.forEach(section => {
+
+      observer.observe(section);
+
+    });
+
+
+
+    // =====================================
+    // CURRENT YEAR
+    // =====================================
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+  </script>
+
+</body>
 </html>
