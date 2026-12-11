@@ -1225,6 +1225,36 @@ body.home-page .hero {
   background: #BAC8B1;
   border-color: #7B9669;
 }
+.menu-link {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) 22px;
+  justify-content: initial;
+  gap: 10px;
+}
+.menu-number {
+  color: var(--jade);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: .12em;
+  font-variant-numeric: tabular-nums;
+  opacity: .82;
+}
+.menu-label {
+  justify-self: start;
+}
+.menu-link > span:last-child {
+  justify-self: end;
+}
+@media (max-width: 560px) {
+  .menu-link {
+    grid-template-columns: 20px minmax(0, 1fr) 18px;
+    gap: 8px;
+  }
+  .menu-number {
+    font-size: 9px;
+  }
+}
 @property --tw-rotate-x {
   syntax: "*";
   inherits: false;

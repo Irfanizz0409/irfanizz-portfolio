@@ -33,7 +33,7 @@
     .education-heading p {
       max-width: 58ch;
       margin: 0 auto;
-      color: var(--muted, #b8beb4);
+      color: var(--text-muted, #b8beb4);
       font-size: 16px;
       line-height: 1.75;
     }
@@ -48,7 +48,7 @@
     }
 
     .education-toolbar-label {
-      color: var(--muted, #b8beb4);
+      color: var(--text-muted, #b8beb4);
       font-size: 13px;
     }
 
@@ -66,7 +66,7 @@
       padding: 8px 14px;
       border: 0;
       border-radius: 999px;
-      color: var(--muted, #b8beb4);
+      color: var(--text-muted, #b8beb4);
       background: transparent;
       font: inherit;
       font-size: 12px;
@@ -80,7 +80,7 @@
 
     .sort-button.is-active {
       color: #10140e;
-      background: var(--accent, #b8ef72);
+      background: var(--jade, #7B9669);
       font-weight: 700;
     }
 
@@ -100,8 +100,8 @@
       width: 1px;
       background: linear-gradient(
         to bottom,
-        var(--accent, #b8ef72),
-        rgba(184,239,114,.12)
+        var(--jade, #7B9669),
+        rgba(123,150,105,.12)
       );
       content: "";
     }
@@ -121,11 +121,11 @@
       width: 42px;
       height: 42px;
       place-items: center;
-      border: 1px solid rgba(184,239,114,.5);
+      border: 1px solid rgba(123,150,105,.6);
       border-radius: 50%;
-      color: var(--accent, #b8ef72);
-      background: var(--page-bg, #11140f);
-      box-shadow: 0 0 0 6px var(--page-bg, #11140f);
+      color: var(--jade, #7B9669);
+      background: var(--bg, #151914);
+      box-shadow: 0 0 0 6px var(--bg, #151914);
       font-size: 12px;
       font-weight: 700;
     }
@@ -140,7 +140,7 @@
 
     .timeline-card:hover {
       transform: translateY(-2px);
-      border-color: rgba(184,239,114,.42);
+      border-color: rgba(123,150,105,.55);
     }
 
     .timeline-card-top {
@@ -156,7 +156,7 @@
       display: inline-flex;
       align-items: center;
       gap: 9px;
-      color: var(--muted, #b8beb4);
+      color: var(--text-muted, #b8beb4);
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 12px;
       letter-spacing: .04em;
@@ -166,8 +166,7 @@
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background: var(--accent, #b8ef72);
-      box-shadow: 0 0 12px rgba(184,239,114,.45);
+      background: var(--jade, #7B9669);
       content: "";
     }
 
@@ -175,7 +174,7 @@
       padding: 6px 11px;
       border: 1px solid var(--border, rgba(255,255,255,.16));
       border-radius: 999px;
-      color: var(--muted, #b8beb4);
+      color: var(--text-muted, #b8beb4);
       font-size: 10px;
       font-weight: 700;
       letter-spacing: .08em;
@@ -191,14 +190,14 @@
 
     .timeline-institution {
       margin: 7px 0 0;
-      color: var(--accent, #b8ef72);
+      color: var(--jade, #7B9669);
       font-size: 14px;
       font-weight: 600;
     }
 
     .timeline-description {
       margin: 12px 0 0;
-      color: var(--muted, #b8beb4);
+      color: var(--text-muted, #b8beb4);
       font-size: 14px;
       line-height: 1.7;
     }
@@ -207,22 +206,18 @@
       display: inline-flex;
       margin-top: 15px;
       padding: 7px 11px;
-      border: 1px solid rgba(184,239,114,.22);
+      border: 1px solid rgba(123,150,105,.28);
       border-radius: 999px;
-      color: var(--muted, #b8beb4);
-      background: rgba(184,239,114,.045);
+      color: var(--text-muted, #b8beb4);
+      background: rgba(123,150,105,.08);
       font-size: 12px;
     }
 
-    /* Certificates: section kekal transparent; hijau hanya pada kad dan aksen */
     .certificate-section {
       margin-top: clamp(56px, 9vw, 100px);
       padding: 0;
       border: 0;
-      border-radius: 0;
-      color: inherit;
       background: transparent;
-      box-shadow: none;
     }
 
     .certificate-heading {
@@ -238,12 +233,13 @@
 
     .certificate-heading p {
       margin: 0;
-      color: rgba(243,247,243,.72);
+      color: var(--text-muted, #b8beb4);
       line-height: 1.7;
     }
 
-    .certificate-heading .eyebrow {
-      color: #7B9669;
+    .certificate-heading .eyebrow,
+    .certificate-number {
+      color: var(--jade, #7B9669);
     }
 
     .certificate-grid {
@@ -277,7 +273,7 @@
 
     .certificate-image-placeholder {
       padding: 16px;
-      color: rgba(243,247,243,.62);
+      color: var(--text-muted, #b8beb4);
       font-size: 13px;
       text-align: center;
     }
@@ -295,7 +291,6 @@
     }
 
     .certificate-number {
-      color: #7B9669;
       font-size: 11px;
       font-weight: 700;
       letter-spacing: .1em;
@@ -304,21 +299,21 @@
 
     .certificate-info h3 {
       margin: 9px 0 6px;
-      color: var(--text, #fff);
+      color: var(--text, #f1f3ed);
       font-size: 17px;
       line-height: 1.35;
     }
 
     .certificate-organizer {
       margin: 0;
-      color: var(--muted, rgba(243,247,243,.82));
+      color: var(--text, #f1f3ed);
       font-size: 13px;
       font-weight: 600;
     }
 
     .certificate-description {
       margin: 10px 0 0;
-      color: var(--muted, rgba(243,247,243,.68));
+      color: var(--text-muted, #b8beb4);
       font-size: 13px;
       line-height: 1.6;
     }
@@ -387,10 +382,6 @@
         flex-direction: column;
       }
 
-      .certificate-section {
-        padding: 0;
-      }
-
       .certificate-grid {
         grid-template-columns: 1fr;
       }
@@ -449,13 +440,47 @@
     </div>
 
     <div class="menu-grid">
-      <a href="index.html" class="menu-link" data-page="home"><span data-ms="Utama" data-en="Home">Utama</span><span>→</span></a>
-      <a href="about.html" class="menu-link" data-page="about"><span data-ms="Tentang" data-en="About">Tentang</span><span>→</span></a>
-      <a href="education.html" class="menu-link" data-page="education"><span data-ms="Pendidikan" data-en="Education">Pendidikan</span><span>→</span></a>
-      <a href="projects.html" class="menu-link" data-page="projects"><span data-ms="Projek" data-en="Projects">Projek</span><span>→</span></a>
-      <a href="skills.html" class="menu-link" data-page="skills"><span data-ms="Kemahiran" data-en="Skills">Kemahiran</span><span>→</span></a>
-      <a href="experience.html" class="menu-link" data-page="experience"><span data-ms="Pengalaman" data-en="Experience">Pengalaman</span><span>→</span></a>
-      <a href="contact.html" class="menu-link menu-contact" data-page="contact"><span data-ms="Hubungi Saya" data-en="Contact">Hubungi Saya</span><span>→</span></a>
+      <a href="index.html" class="menu-link" data-page="home">
+        <span class="menu-number" aria-hidden="true">01</span>
+        <span class="menu-label" data-ms="Utama" data-en="Home">Utama</span>
+        <span aria-hidden="true">→</span>
+      </a>
+
+      <a href="about.html" class="menu-link" data-page="about">
+        <span class="menu-number" aria-hidden="true">02</span>
+        <span class="menu-label" data-ms="Tentang" data-en="About">Tentang</span>
+        <span aria-hidden="true">→</span>
+      </a>
+
+      <a href="education.html" class="menu-link" data-page="education">
+        <span class="menu-number" aria-hidden="true">03</span>
+        <span class="menu-label" data-ms="Pendidikan" data-en="Education">Pendidikan</span>
+        <span aria-hidden="true">→</span>
+      </a>
+
+      <a href="projects.html" class="menu-link" data-page="projects">
+        <span class="menu-number" aria-hidden="true">04</span>
+        <span class="menu-label" data-ms="Projek" data-en="Projects">Projek</span>
+        <span aria-hidden="true">→</span>
+      </a>
+
+      <a href="skills.html" class="menu-link" data-page="skills">
+        <span class="menu-number" aria-hidden="true">05</span>
+        <span class="menu-label" data-ms="Kemahiran" data-en="Skills">Kemahiran</span>
+        <span aria-hidden="true">→</span>
+      </a>
+
+      <a href="experience.html" class="menu-link" data-page="experience">
+        <span class="menu-number" aria-hidden="true">06</span>
+        <span class="menu-label" data-ms="Pengalaman" data-en="Experience">Pengalaman</span>
+        <span aria-hidden="true">→</span>
+      </a>
+
+      <a href="contact.html" class="menu-link menu-contact" data-page="contact">
+        <span class="menu-number" aria-hidden="true">07</span>
+        <span class="menu-label" data-ms="Hubungi Saya" data-en="Contact">Hubungi Saya</span>
+        <span aria-hidden="true">→</span>
+      </a>
     </div>
 
     <div class="menu-footer">
@@ -477,12 +502,10 @@
       <span class="eyebrow" data-ms="02 / LATAR AKADEMIK" data-en="02 / ACADEMIC BACKGROUND">
         02 / LATAR AKADEMIK
       </span>
-
       <h1>
         <span data-ms="Perjalanan" data-en="My">Perjalanan</span>
         <span data-ms="pendidikan" data-en="education">pendidikan</span>
       </h1>
-
       <p
         data-ms="Dari persekolahan, ke pengajian diploma, dan seterusnya ke pengalaman industri."
         data-en="From secondary school, to diploma studies, and onward to industry experience."
@@ -520,11 +543,7 @@
           <p class="timeline-institution" data-ms="Pendidikan menengah" data-en="Secondary education">
             Pendidikan menengah
           </p>
-          <p
-            class="timeline-description"
-            data-ms="Melengkapkan pendidikan menengah dan memperoleh kelayakan SPM."
-            data-en="Completed secondary education and earned the SPM qualification."
-          >
+          <p class="timeline-description" data-ms="Melengkapkan pendidikan menengah dan memperoleh kelayakan SPM." data-en="Completed secondary education and earned the SPM qualification.">
             Melengkapkan pendidikan menengah dan memperoleh kelayakan SPM.
           </p>
         </div>
@@ -543,11 +562,7 @@
           <p class="timeline-institution" data-ms="Pengajian politeknik" data-en="Polytechnic studies">
             Pengajian politeknik
           </p>
-          <p
-            class="timeline-description"
-            data-ms="Pengajian dengan tumpuan pada kursus perisian dan teknologi digital."
-            data-en="Studies focused on software courses and digital technology."
-          >
+          <p class="timeline-description" data-ms="Pengajian dengan tumpuan pada kursus perisian dan teknologi digital." data-en="Studies focused on software courses and digital technology.">
             Pengajian dengan tumpuan pada kursus perisian dan teknologi digital.
           </p>
           <span class="timeline-note" data-ms="Tamat: Ogos 2026" data-en="Completed: August 2026">
@@ -565,10 +580,7 @@
             </span>
             <span class="timeline-type" data-ms="Selesai" data-en="Completed">Selesai</span>
           </div>
-          <h2
-            data-ms="Latihan industri di OhhMyGadget, Kulai"
-            data-en="Internship at OhhMyGadget, Kulai"
-          >
+          <h2 data-ms="Latihan industri di OhhMyGadget, Kulai" data-en="Internship at OhhMyGadget, Kulai">
             Internship at OhhMyGadget, Kulai
           </h2>
           <p class="timeline-institution" data-ms="Pengalaman praktikal" data-en="Hands-on experience">
@@ -592,89 +604,198 @@
         </span>
         <h2 data-ms="Certificates" data-en="Certificates">Certificates</h2>
         <p
-          data-ms="Sijil dan latihan yang ingin saya kongsikan."
-          data-en="Certificates and training I would like to share."
+          data-ms="Sijil, latihan dan pencapaian yang saya ingin kongsikan."
+          data-en="Certificates, training and achievements I would like to share."
         >
-          Sijil dan latihan yang ingin saya kongsikan.
+          Sijil, latihan dan pencapaian yang saya ingin kongsikan.
         </p>
       </div>
 
       <div class="certificate-grid">
         <article class="certificate-card">
           <div class="certificate-image">
-            <span class="certificate-image-placeholder">Gambar sijil 1</span>
-            <img src="./pic/cert1.jpeg" alt="Gambar sijil 1" onerror="this.remove()" />
+            <span class="certificate-image-placeholder">Certificate 1</span>
+            <img src="./pic/cert1.jpeg" alt="Microsoft security and generative AI certificate" onerror="this.remove()" />
           </div>
           <div class="certificate-info">
             <span class="certificate-number">CERTIFICATE 01</span>
-            <h3>Nama sijil 1</h3>
-            <p class="certificate-organizer">Nama penganjur</p>
-            <p class="certificate-description">Penerangan ringkas tentang sijil ini.</p>
+            <h3
+              data-ms="Asas Keselamatan, Pematuhan dan Identiti &amp; Generative AI"
+              data-en="Security, Compliance &amp; Identity Fundamentals and Generative AI"
+            >
+              Asas Keselamatan, Pematuhan dan Identiti &amp; Generative AI
+            </h3>
+            <p
+              class="certificate-organizer"
+              data-ms="Ready4AI &amp; Security Malaysia · Microsoft · LinkedIn"
+              data-en="Ready4AI &amp; Security Malaysia · Microsoft · LinkedIn"
+            >
+              Ready4AI &amp; Security Malaysia · Microsoft · LinkedIn
+            </p>
+            <p
+              class="certificate-description"
+              data-ms="Menyertai kursus Security, Compliance and Identity Fundamentals serta Generative AI from Microsoft and LinkedIn pada Disember 2024."
+              data-en="Completed courses in Security, Compliance and Identity Fundamentals and Generative AI from Microsoft and LinkedIn in December 2024."
+            >
+              Menyertai kursus Security, Compliance and Identity Fundamentals serta
+              Generative AI from Microsoft and LinkedIn pada Disember 2024.
+            </p>
           </div>
         </article>
 
         <article class="certificate-card">
           <div class="certificate-image">
-            <span class="certificate-image-placeholder">Gambar sijil 2</span>
-            <img src="./pic/cert2.jpeg" alt="Gambar sijil 2" onerror="this.remove()" />
+            <span class="certificate-image-placeholder">Certificate 2</span>
+            <img src="./pic/cert2.jpg" alt="IRISE 2025 gold medal certificate" onerror="this.remove()" />
           </div>
           <div class="certificate-info">
             <span class="certificate-number">CERTIFICATE 02</span>
-            <h3>Nama sijil 2</h3>
-            <p class="certificate-organizer">Nama penganjur</p>
-            <p class="certificate-description">Penerangan ringkas tentang sijil ini.</p>
+            <h3
+              data-ms="Pingat Emas — Aplikasi Bahasa Isyarat dengan AR dan AI"
+              data-en="Gold Medal — Sign Language Application with AR and AI"
+            >
+              Pingat Emas — Aplikasi Bahasa Isyarat dengan AR dan AI
+            </h3>
+            <p
+              class="certificate-organizer"
+              data-ms="DIGIT360 &amp; Information Science Studies, UiTM Kelantan"
+              data-en="DIGIT360 &amp; Information Science Studies, UiTM Kelantan"
+            >
+              DIGIT360 &amp; Information Science Studies, UiTM Kelantan
+            </p>
+            <p
+              class="certificate-description"
+              data-ms="Memenangi pingat emas kategori Tertiary (Science and Technology) — Online di International Research and Information Science Expo 2025 untuk projek aplikasi bahasa isyarat dengan AR dan AI."
+              data-en="Won a gold medal in the Tertiary (Science and Technology) — Online category at the International Research and Information Science Expo 2025 for an AR and AI sign language application."
+            >
+              Memenangi pingat emas kategori Tertiary (Science and Technology) —
+              Online di International Research and Information Science Expo 2025
+              untuk projek aplikasi bahasa isyarat dengan AR dan AI.
+            </p>
           </div>
         </article>
 
         <article class="certificate-card">
           <div class="certificate-image">
-            <span class="certificate-image-placeholder">Gambar sijil 3</span>
-            <img src="./pic/cert3.jpeg" alt="Gambar sijil 3" onerror="this.remove()" />
+            <span class="certificate-image-placeholder">Certificate 3</span>
+            <img src="./pic/cert3.jpg" alt="INNOCOM 2024 winner certificate" onerror="this.remove()" />
           </div>
           <div class="certificate-info">
             <span class="certificate-number">CERTIFICATE 03</span>
-            <h3>Nama sijil 3</h3>
-            <p class="certificate-organizer">Nama penganjur</p>
-            <p class="certificate-description">Penerangan ringkas tentang sijil ini.</p>
+            <h3
+              data-ms="Johan — INNOCOM Sustainability 2024"
+              data-en="Champion — INNOCOM Sustainability 2024"
+            >
+              Johan — INNOCOM Sustainability 2024
+            </h3>
+            <p
+              class="certificate-organizer"
+              data-ms="INNOCOM 2024 · Politeknik Tuanku Syed Sirajuddin"
+              data-en="INNOCOM 2024 · Politeknik Tuanku Syed Sirajuddin"
+            >
+              INNOCOM 2024 · Politeknik Tuanku Syed Sirajuddin
+            </p>
+            <p
+              class="certificate-description"
+              data-ms="Menerima anugerah Johan untuk projek Daily Use Sign Language with AR and AI (BIM) dalam acara bertema kelestarian dan SDG pada November 2024."
+              data-en="Received the Champion award for the Daily Use Sign Language with AR and AI (BIM) project at a sustainability and SDG-themed event in November 2024."
+            >
+              Menerima anugerah Johan untuk projek Daily Use Sign Language with AR
+              and AI (BIM) dalam acara bertema kelestarian dan SDG pada November 2024.
+            </p>
           </div>
         </article>
 
         <article class="certificate-card">
           <div class="certificate-image">
-            <span class="certificate-image-placeholder">Gambar sijil 4</span>
-            <img src="./pic/cert4.jpeg" alt="Gambar sijil 4" onerror="this.remove()" />
+            <span class="certificate-image-placeholder">Certificate 4</span>
+            <img src="./pic/cert4.jpg" alt="Web hosting workshop certificate" onerror="this.remove()" />
           </div>
           <div class="certificate-info">
             <span class="certificate-number">CERTIFICATE 04</span>
-            <h3>Nama sijil 4</h3>
-            <p class="certificate-organizer">Nama penganjur</p>
-            <p class="certificate-description">Penerangan ringkas tentang sijil ini.</p>
+            <h3
+              data-ms="Bengkel: How to Use Web Hosting"
+              data-en="Workshop: How to Use Web Hosting"
+            >
+              Bengkel: How to Use Web Hosting
+            </h3>
+            <p
+              class="certificate-organizer"
+              data-ms="CodeX · Koperasi Pakar Digital Kedah Berhad"
+              data-en="CodeX · Koperasi Pakar Digital Kedah Berhad"
+            >
+              CodeX · Koperasi Pakar Digital Kedah Berhad
+            </p>
+            <p
+              class="certificate-description"
+              data-ms="Menyertai bengkel pengenalan kepada penggunaan web hosting pada November 2025."
+              data-en="Attended an introductory workshop on using web hosting in November 2025."
+            >
+              Menyertai bengkel pengenalan kepada penggunaan web hosting pada November 2025.
+            </p>
           </div>
         </article>
 
         <article class="certificate-card">
           <div class="certificate-image">
-            <span class="certificate-image-placeholder">Gambar sijil 5</span>
-            <img src="./pic/cert5.jpeg" alt="Gambar sijil 5" onerror="this.remove()" />
+            <span class="certificate-image-placeholder">Certificate 5</span>
+            <img src="./pic/cert5.jpg" alt="IoT sensors and data collection certificate" onerror="this.remove()" />
           </div>
           <div class="certificate-info">
             <span class="certificate-number">CERTIFICATE 05</span>
-            <h3>Nama sijil 5</h3>
-            <p class="certificate-organizer">Nama penganjur</p>
-            <p class="certificate-description">Penerangan ringkas tentang sijil ini.</p>
+            <h3
+              data-ms="IR4.0: Pengenalan kepada Sensor IoT &amp; Pengumpulan Data"
+              data-en="IR4.0: Introduction to IoT Sensors &amp; Data Collection"
+            >
+              IR4.0: Pengenalan kepada Sensor IoT &amp; Pengumpulan Data
+            </h3>
+            <p
+              class="certificate-organizer"
+              data-ms="Jabatan Teknologi Maklumat dan Komunikasi, PTSS"
+              data-en="Department of Information and Communication Technology, PTSS"
+            >
+              Jabatan Teknologi Maklumat dan Komunikasi, PTSS
+            </p>
+            <p
+              class="certificate-description"
+              data-ms="Mengikuti program pengenalan sensor IoT dan pengumpulan data yang dianjurkan pada Mac 2024."
+              data-en="Attended an introductory program on IoT sensors and data collection in March 2024."
+            >
+              Mengikuti program pengenalan sensor IoT dan pengumpulan data
+              yang dianjurkan pada Mac 2024.
+            </p>
           </div>
         </article>
 
         <article class="certificate-card">
           <div class="certificate-image">
-            <span class="certificate-image-placeholder">Gambar sijil 6</span>
-            <img src="./pic/cert6.jpeg" alt="Gambar sijil 6" onerror="this.remove()" />
+            <span class="certificate-image-placeholder">Certificate 6</span>
+            <img src="./pic/cert6.jpg" alt="Deaf for All Malaysian Sign Language course certificate" onerror="this.remove()" />
           </div>
           <div class="certificate-info">
             <span class="certificate-number">CERTIFICATE 06</span>
-            <h3>Nama sijil 6</h3>
-            <p class="certificate-organizer">Nama penganjur</p>
-            <p class="certificate-description">Penerangan ringkas tentang sijil ini.</p>
+            <h3
+              data-ms="Deaf for All: Kursus Bahasa Isyarat Malaysia 2024"
+              data-en="Deaf for All: Malaysian Sign Language Course 2024"
+            >
+              Deaf for All: Kursus Bahasa Isyarat Malaysia 2024
+            </h3>
+            <p
+              class="certificate-organizer"
+              data-ms="Program Sijil Kemahiran Hotel dan Katering, PTSS · Unit Latihan dan Pendidikan Lanjutan, PTSS"
+              data-en="Hotel and Catering Skills Certificate Program, PTSS · Continuing Training and Education Unit, PTSS"
+            >
+              Program Sijil Kemahiran Hotel dan Katering, PTSS ·
+              Unit Latihan dan Pendidikan Lanjutan, PTSS
+            </p>
+            <p
+              class="certificate-description"
+              data-ms="Menyertai Kursus Bahasa Isyarat Malaysia melalui program Deaf for All pada Oktober 2024."
+              data-en="Attended the Malaysian Sign Language Course through the Deaf for All program in October 2024."
+            >
+              Menyertai Kursus Bahasa Isyarat Malaysia melalui program Deaf for All
+              pada Oktober 2024.
+            </p>
           </div>
         </article>
       </div>
