@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ms" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | IRFANIZZ</title>
+  <meta name="description" content="Selected projects and work by Irfan." />
+  <meta name="theme-color" content="#151914" />
+  <link href="./output.css" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="brand" aria-label="IRFANIZZ Home">IrfanIzz<span>.</span></a>
+      <div class="nav-controls">
+        <div class="language-switch" aria-label="Language selector">
+          <button class="language-btn active" data-lang="ms">BM</button>
+          <button class="language-btn" data-lang="en">EN</button>
+        </div>
+        <button class="icon-button theme-toggle" id="themeToggle" aria-label="Switch theme" title="Switch theme">
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+        <button class="icon-button menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="menuPanel">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+  <aside class="menu-panel" id="menuPanel" aria-label="Navigation menu" aria-hidden="true" inert>
+    <div class="menu-heading">
+      <span class="brand">IRFANIZZ<span>.</span></span>
+      <button class="icon-button close-menu" id="closeMenu" aria-label="Close menu">&times;</button>
+    </div>
+    <div class="menu-grid">
+      <a href="index.html" class="menu-link" data-page="home"><span data-ms="Utama" data-en="Home">Utama</span><span>→</span></a>
+      <a href="about.html" class="menu-link" data-page="about"><span data-ms="Tentang" data-en="About">Tentang</span><span>→</span></a>
+      <a href="education.html" class="menu-link" data-page="education"><span data-ms="Pendidikan" data-en="Education">Pendidikan</span><span>→</span></a>
+      <a href="projects.html" class="menu-link" data-page="projects"><span data-ms="Projek" data-en="Projects">Projek</span><span>→</span></a>
+      <a href="skills.html" class="menu-link" data-page="skills"><span data-ms="Kemahiran" data-en="Skills">Kemahiran</span><span>→</span></a>
+      <a href="experience.html" class="menu-link" data-page="experience"><span data-ms="Pengalaman" data-en="Experience">Pengalaman</span><span>→</span></a>
+      <a href="contact.html" class="menu-link menu-contact" data-page="contact"><span data-ms="Hubungi Saya" data-en="Contact">Hubungi Saya</span><span>→</span></a>
+    </div>
+    <div class="menu-footer">
+      <div class="menu-theme">
+        <span data-ms="Tema" data-en="Theme">Tema</span>
+        <div class="theme-options">
+          <button class="theme-option" data-theme-choice="light" aria-label="Light mode">☀</button>
+          <button class="theme-option active" data-theme-choice="dark" aria-label="Dark mode">☾</button>
+        </div>
+      </div>
+      <a href="contact.html" class="contact-cta" data-ms="Mari Berhubung" data-en="Get in touch">Mari Berhubung <span>↗</span></a>
+    </div>
+  </aside>
+
+  <main class="container">
+    <section id="projects" class="section content-section" data-reveal>
+
+      <div class="section-heading">
+
+        <span class="eyebrow">03 / SELECTED WORK</span>
+
+        <h2
+          data-ms="Projek Pilihan"
+          data-en="Selected Projects"
+        >
+          Projek Pilihan
+        </h2>
+
+        <p
+          data-ms="Beberapa projek dan hasil kerja yang ingin saya kongsikan."
+          data-en="A selection of projects and work I'd like to share."
+        >
+          Beberapa projek dan hasil kerja yang ingin saya kongsikan.
+        </p>
+
+      </div>
+
+
+      <div class="project-grid">
+
+
+        <!-- Project 01 -->
+
+        <article class="project-card">
+
+          <div class="project-visual">
+            01
+          </div>
+
+          <div class="project-info">
+
+            <span class="card-label">
+              WEB DEVELOPMENT
+            </span>
+
+            <h3>[Nama projek pertama]</h3>
+
+            <p>
+              [Penerangan ringkas tentang projek dan peranan anda.]
+            </p>
+
+            <span class="tech-list">
+              [PHP · Laravel · MySQL]
+            </span>
+
+          </div>
+
+        </article>
+
+
+        <!-- Project 02 -->
+
+        <article class="project-card">
+
+          <div class="project-visual">
+            02
+          </div>
+
+          <div class="project-info">
+
+            <span class="card-label">
+              WEB APPLICATION
+            </span>
+
+            <h3>[Nama projek kedua]</h3>
+
+            <p>
+              [Penerangan ringkas tentang projek dan fungsi utamanya.]
+            </p>
+
+            <span class="tech-list">
+              [HTML · CSS · JavaScript]
+            </span>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a href="index.html" class="brand">IRFANIZZ<span>.</span></a>
+      <p>© <span id="year"></span> IRFANIZZ. All rights reserved.</p>
+      <a href="index.html" class="back-top">Back to home ↑</a>
+    </div>
+  </footer>
+  <script src="./js/main.js" defer></script>
+
+</body>
+</html>
