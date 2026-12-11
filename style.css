@@ -1267,3 +1267,14 @@ body.home-page .hero {
     transition: none;
   }
 }
+
+[data-theme="light"] .home-link-card {
+  background: #BAC8B1;
+  border-color: rgba(64, 78, 59, 0.2);
+}
+
+[data-theme="light"] .home-link-card:hover,
+[data-theme="light"] .home-link-card:focus-visible {
+  background: #BAC8B1;
+  border-color: #7B9669;
+}
